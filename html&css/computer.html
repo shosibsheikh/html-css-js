@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shoBI 1</title>
+</head>
+<style>
+*{
+        margin: 0%;
+        padding: 0PX; 
+    }
+    .header{
+        align-items: center;
+        display: flex; 
+        height: 70px;
+        background-color: yellow;
+        color: aqua; 
+    }  
+    .menu{
+        width: 50%;
+    }
+    .menu ul {
+      display: flex;
+    }
+    .menu ul li a{
+         text-align: center;
+        }
+    .menu ul li{
+        display: flex;
+        padding: 20px;
+     }    
+    .menu ul li:hover{
+        background-color: red;
+        color: white;
+    }
+    .menu ul li a{
+        text-decoration: none;
+    }
+    .menu ul li:hover ul{
+            display: block;
+            text-align: center;
+    }
+    .logo div{
+        width: 10%;
+        float: left;
+        text-align: center;
+        margin-left: 4%;
+    }
+     .bg{
+            display: block;
+            text-align: center;
+            font-size: 20px;
+            width: 233px;
+            height: 233px;
+            background-color: green;
+            border-style: solid; 
+            /* display: flex;  */
+            margin: 5%;
+            transition-duration: 1s; 
+            transition-property: all;
+    }
+    .bg:hover {
+        background-color: red;
+        border-radius: 150%;
+        transform: rotate(170deg);    
+    }
+    .bg h1{
+       text-align: center;
+       margin-left: 15%;
+       margin-top: 35%;
+    }
+    .bg h2{ 
+       text-align: center;
+       margin-left: 15%;
+       margin-top: 35%;
+    }
+    .bg h3{ 
+       text-align: center right;
+       margin-left: 1%;
+       margin-top: 100%;
+    }
+
+     </style>
+    <body>
+    <header class="header">
+        <nav class="main-nav">
+            <div class="loge">
+                <div><h1>pakistan</h1></div>
+                <h2>NAVIGATION</h2>
+                </div>
+                <div class="menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Signup</a></li>
+                    <li><a href="#">Contact</a>
+                        <ul>
+                            <li><a href="#">box 1</a></li>
+                            <li><a href="#">box 2</a></li>
+                            <li><a href="#">box 3</a></li>
+                            <li><a href="#">box 4</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="bg"> <h1>pakistan</h1>
+    <div class="bg"> <h2>pakistan</h2>
+    <div class="bg"> <h3>pakistan</h3>
+    </div>
+</body>
+</html>

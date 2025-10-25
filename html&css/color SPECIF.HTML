@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>color SPECIFICITY</title>
+    <style>
+        /* specificity selector is 1 */
+        h1 {
+            color: green;
+        }
+
+        /* specificity selector is 10 */
+        h1.yellow {
+            color: yellow;
+        }    
+        /* specificity selector is 10 */
+        .cred {
+            color: red;
+        }
+
+        /* specificity selector is 10 */
+        .cpurple {
+            color: purple;
+        }
+
+        /* example of attribuet selector specificity selector is 10 */
+        [data-x=a] {
+            color: brown;
+        }    
+    </style>
+</head>
+
+<body>
+    <DIV>
+        <!-- <style="no 1 specificity"> -->
+        <H1 class="yellow cRed cPURPEL" data-x="a"> css SPECIFICITY</H1>
+        <!-- <h1 class="yellow cred cpurpie" data-x="a">css SPECIFICITY</h1> -->
+    </DIV>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more css selector</title>
+    <style>
+        /* .box:first-child{
+            background-color: red; */
+        
+        /* .box::first-line{
+            color: yellow;
+        } */
+        /* .boxes *{
+            color: brown;
+            border: 2px solid black;
+        }
+        p,a,.box, [data-color="primary"]{
+            /* margin-top: 45PX; */
+            /* padding-top: 45PX; } */
+                       /* odd */
+        /* .box:nth-child(even){
+            background-color: blue;
+        } */
+        /* .box:nth-last-child(3){
+            background-color: red;
+        } */
+        .boxes::before{
+         content:" is good";
+         color: blue;
+        }
+        .boxes::after {
+         content:" is also good";
+         color: greenyellow;
+        } 
+        ::selection{
+            color: blue;
+            background: goldenrod;
+        } 
+        .box::first-letter{
+            color: rgb(94, 4, 4);
+            font-size: 23PX;
+        }
+        input::placeholder{
+            color: red;
+            font-size: larger;
+        }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">I am a box</div>
+        <div class="box">I am a box</div>
+        <div class="box">I am a box</div>
+        <input type="text"placeholder="type your name hear">
+    </div>
+</body>
+</html>

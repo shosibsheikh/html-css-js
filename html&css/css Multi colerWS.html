@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css M c WAB site</title>
+    <style>
+        /* :root{
+            --primary-color: rgb(238, 77, 238);
+            --text-color: rgb(249, 245, 245);
+            --secondery-coloe: rgb(141, 187, 141);
+        } */
+        :root{
+            --primary-color: rgb(231, 157, 208);
+            --text-color: rgb(249, 245, 245);
+            --secondery-coloe: rgba(191, 226, 64, 0.66);
+        }
+         *{
+            padding: 0;
+            margin: 0;
+         }
+         body{
+            background-color: var(--text-color);
+         }
+         nav{
+            background-color: var(--secondery-coloe);
+            padding: 12px, 0;
+            font-family: "poppins",Arial, Helvetica, sans-serif;
+         }
+         ul li{
+            list-style: none;
+            display: inline;
+            padding: 23px;
+            font-weight: bolder;
+          
+         }
+         ul li a{
+            color: var(--primary-color);
+            text-decoration: none;
+         }
+    </style>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img width="39px" src="car.jpg" alt="">
+            </div>
+            <ul>
+                <li><a href="/">home</a></li>
+                <li><a href="/">about</a></li>
+                <li><a href="/">services</a></li>
+                <li><a href="/">contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>
